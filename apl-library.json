@@ -3,7 +3,7 @@
  "package": "pycpfcnpj",
  "version": "1.0.0",
  "title": "مكتبة pycpfcnpj للغة APL",
- "description": "مكتبة pycpfcnpj للغة APL. كلمات عربية للغة APL تلف حزمة pycpfcnpj.",
+ "description": "توليد أرقام السجل البرازيلي والتحقق منها بأسماء عربية: الأفراد والشركات.",
  "entry": "pycpfcnpj_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
