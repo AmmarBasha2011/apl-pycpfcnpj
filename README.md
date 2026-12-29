@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pycpfcnpj للغة APL
 
 مكتبة pycpfcnpj للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pycpfcnpj`.
